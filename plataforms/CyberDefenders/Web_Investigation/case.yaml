@@ -1,0 +1,26 @@
+case:
+  id: LAB-001
+  title: Web Investigation
+  platform: CyberDefenders
+  status: completed
+  analyst: Wellington Donato
+
+context:
+  type: Web Investigation
+  summary: >
+    Investigação de tráfego HTTP em um arquivo PCAP,
+    com foco na identificação de atividade maliciosa,
+    exploração de SQL Injection e ações realizadas pelo atacante.
+
+scope:
+  source: PCAP
+  assets:
+    - Web Server
+    - Client
+
+objectives:
+  - Identificar a atividade maliciosa
+  - Identificar o atacante
+  - Analisar as técnicas utilizadas
+  - Identificar evidências e IOCs
+  - Reconstruir a sequência dos eventos

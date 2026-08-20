@@ -1,0 +1,17 @@
+case:
+  id:
+  title:
+  platform:
+  status:
+  analyst:
+
+context:
+  type:
+  summary:
+
+scope:
+  source:
+  assets: []
+
+objectives:
+  - 
